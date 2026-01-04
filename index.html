@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Modern Landing Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "primary-dark": "#0b5cb3",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 antialiased overflow-x-hidden">
+<div class="relative flex min-h-screen w-full flex-col group/design-root">
+<!-- Top App Bar -->
+<nav class="sticky top-0 z-50 flex items-center bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 p-4 pb-2 justify-between">
+<h2 class="text-gray-900 dark:text-white text-xl font-extrabold leading-tight tracking-[-0.015em] flex-1">BrandName</h2>
+<div class="flex items-center justify-end gap-4">
+<a class="hidden sm:block text-gray-600 dark:text-gray-400 text-sm font-semibold hover:text-primary dark:hover:text-primary transition-colors" href="#">Log In</a>
+<button class="bg-primary hover:bg-primary-dark text-white text-sm font-bold py-2 px-4 rounded-full transition-colors">
+                    Get Started
+                </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="@container w-full bg-white dark:bg-background-dark pb-8 pt-6">
+<div class="flex flex-col gap-6 px-4 @[480px]:gap-8 @[864px]:flex-row-reverse @[864px]:items-center max-w-6xl mx-auto">
+<!-- Hero Image -->
+<div class="w-full aspect-video rounded-xl bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-sm @[864px]:w-1/2">
+<div class="w-full h-full bg-cover bg-center" data-alt="Data analytics dashboard displayed on a modern laptop screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3gLZGKMQ-GbAcd9uskxqbq-ln2YydId6_JE2gcJYwk1ZgDmCXl8zRQMuhamfJwcChZ-nGr-y6nVELynUQcZkuvJvmMOyfB1LvGkLlRVPJBboBM5S03diiUQrbDCuR-j73bGBzhroBdYRkPrqvHWA1pweeR3_zKjNf5PPIeVNMU0KXYmccStVEC4pqBVkN7qBayHI1o5bTcKoxyZG5dLh1xDC-r275IBipjeLAZ7wvU7Q1B7hNmnJzcTAxxSvItLArC835sdolJs0r");'>
+</div>
+</div>
+<!-- Hero Text -->
+<div class="flex flex-col gap-6 @[864px]:w-1/2 @[864px]:pr-10">
+<div class="flex flex-col gap-4 text-left">
+<h1 class="text-gray-900 dark:text-white text-4xl font-extrabold leading-[1.1] tracking-[-0.033em] @[480px]:text-5xl">
+                            Build Your Future Today
+                        </h1>
+<h2 class="text-gray-600 dark:text-gray-400 text-lg font-medium leading-relaxed">
+                            The smartest way to manage your digital assets with bank-grade security and real-time insights.
+                        </h2>
+</div>
+<div class="flex flex-col sm:flex-row gap-3">
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary hover:bg-primary-dark transition-colors text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started</span>
+</button>
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors text-gray-900 dark:text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Learn More</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Feature Section -->
+<section class="bg-background-light dark:bg-background-dark py-12 px-4">
+<div class="max-w-6xl mx-auto flex flex-col gap-10">
+<div class="flex flex-col gap-2">
+<h2 class="text-primary text-sm font-bold uppercase tracking-wider">Why Choose Us</h2>
+<h3 class="text-gray-900 dark:text-white text-3xl font-extrabold leading-tight max-w-[720px]">
+                        Key Features designed for scale
+                    </h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Feature 1 -->
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">speed</span>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold">Fast Performance</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Optimized for speed so you never have to wait for your data to load.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">security</span>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold">Secure Data</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Bank-grade encryption keeps your sensitive information private.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold">24/7 Support</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Our dedicated team is here to help you around the clock.</p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">extension</span>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold">Easy Integration</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Seamlessly connects with the tools you already use every day.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline / How it works -->
+<section class="bg-white dark:bg-gray-900 py-16 px-4">
+<div class="max-w-xl mx-auto">
+<div class="text-center mb-12">
+<h3 class="text-gray-900 dark:text-white text-3xl font-extrabold leading-tight">
+                        How it Works
+                    </h3>
+<p class="text-gray-600 dark:text-gray-400 mt-2">Get started in three simple steps</p>
+</div>
+<div class="grid grid-cols-[60px_1fr] gap-x-4">
+<!-- Step 1 -->
+<div class="flex flex-col items-center pt-2">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white shadow-lg z-10">
+<span class="material-symbols-outlined">person_add</span>
+</div>
+<div class="w-0.5 bg-gray-200 dark:bg-gray-700 h-full min-h-[60px]"></div>
+</div>
+<div class="flex flex-col pb-12 pt-2">
+<h4 class="text-gray-900 dark:text-white text-xl font-bold mb-2">Create an Account</h4>
+<p class="text-gray-600 dark:text-gray-400 text-base">Sign up in seconds with your email or social media accounts. No credit card required for the free tier.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center">
+<div class="w-0.5 bg-gray-200 dark:bg-gray-700 h-4"></div>
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-white dark:bg-gray-800 border-2 border-primary text-primary shadow-lg z-10">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="w-0.5 bg-gray-200 dark:bg-gray-700 h-full min-h-[60px]"></div>
+</div>
+<div class="flex flex-col pb-12 pt-2">
+<h4 class="text-gray-900 dark:text-white text-xl font-bold mb-2">Customize your Profile</h4>
+<p class="text-gray-600 dark:text-gray-400 text-base">Tailor your workspace to fit your needs. Add team members, set permissions, and configure your dashboard.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center">
+<div class="w-0.5 bg-gray-200 dark:bg-gray-700 h-4"></div>
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-white dark:bg-gray-800 border-2 border-primary text-primary shadow-lg z-10">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+</div>
+<div class="flex flex-col pb-2 pt-2">
+<h4 class="text-gray-900 dark:text-white text-xl font-bold mb-2">Launch your first project</h4>
+<p class="text-gray-600 dark:text-gray-400 text-base">You are ready to go! Start managing your assets and tracking performance immediately.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-background-light dark:bg-background-dark py-16 px-4">
+<div class="max-w-6xl mx-auto">
+<h3 class="text-gray-900 dark:text-white text-3xl font-extrabold leading-tight mb-10 text-center">
+                    Trusted by Experts
+                </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Review 1 -->
+<div class="flex flex-col gap-4 rounded-2xl bg-white dark:bg-gray-900 p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="bg-gray-200 bg-center bg-no-repeat bg-cover rounded-full size-12" data-alt="Portrait of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFrdq9UwlqGLHLqfFJvnxf8CpQ6cHYjuD_3_63UfuTscl3eAzM6bk0mQa_yWVn6RRihU2XGyWkiZCSDutukk9hrhMQc8WZG02kqkBdE-mp3hLyhXuItp-_R1Nfxm-oh2cP4T8J-pBO1mnLTu-9Na5HXtCb-Ggs9SJrR9Q147ESAnkpZyiUvKNnIuCMngPcPEuMem1KjCGpyLo6jjjPMRQ36nob2X22Pc3ffcqmUzQQTTbHBWhYof_AKStMQ4BBtHfOvOwYhF07eAVs");'></div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-bold">Jane Doe</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">CEO, TechStart</p>
+</div>
+</div>
+<div class="flex text-yellow-400 gap-0.5">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300 text-base italic leading-relaxed">"This app changed how we work entirely. The workflow is seamless and intuitive, saving us hours every week."</p>
+</div>
+<!-- Review 2 -->
+<div class="flex flex-col gap-4 rounded-2xl bg-white dark:bg-gray-900 p-6 shadow-sm border border-gray-100 dark:border-gray-800 hidden md:flex">
+<div class="flex items-center gap-3">
+<div class="bg-gray-200 bg-center bg-no-repeat bg-cover rounded-full size-12" data-alt="Portrait of Mark Smith" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDgj1CBzWDkDjvGTh01QRrnhNUt6e-mPBvIXs87suRWSWwGjeuXKgwO6bupEqvsVAXJqWwiqPSRJ-kJ76DtQXvqal2pUOCdWm6hrUvJPYOswSvjJP8V3jfg0UDQaTEY40962BoJpV5dIBjQIyRtMvQBA1QOUgrdxWkyb0QQQ8etUYAQNSAxhOPyBwiqHCU9fRqcQ_-jun-d5wMqsM8WK364wbDkQbR1kjrTK4C4xW42ZiP3EudKR-EDzCVkkcgf4srh5kg7cpQfegFE");'></div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-bold">Mark Smith</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">Product Manager</p>
+</div>
+</div>
+<div class="flex text-yellow-400 gap-0.5">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star_half</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300 text-base italic leading-relaxed">"The analytics features are top-notch. I can finally see where my team is spending their time."</p>
+</div>
+<!-- Review 3 -->
+<div class="flex flex-col gap-4 rounded-2xl bg-white dark:bg-gray-900 p-6 shadow-sm border border-gray-100 dark:border-gray-800 hidden lg:flex">
+<div class="flex items-center gap-3">
+<div class="bg-gray-200 bg-center bg-no-repeat bg-cover rounded-full size-12" data-alt="Portrait of Sarah Lee" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC99c2ME9W_UjAeHHaTB_70O0fVA7HcchLovOTcuXqo1cXmp3gtPC4Es3QJyxV2kfsSRcgv-g-CYeZjNmuXjnjIS13MuLtl9N0sn7YasfprmzgwQY8Oc6AV8FPZdYbHzREWnrvf1JFX8yvVb5baLvbBcl7q60nZCYd0SKgsf9kTEvr8jX5hzHhrbPZC95eonxL1gOSpHg8pRqvLqIxLlD3t9RaMglA1eVS8sGhMO4BYPWycvngu4oL4YD7kTCFZaz6O19MO91TmHhZs");'></div>
+<div>
+<p class="text-gray-900 dark:text-white text-base font-bold">Sarah Lee</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">Freelancer</p>
+</div>
+</div>
+<div class="flex text-yellow-400 gap-0.5">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300 text-base italic leading-relaxed">"Customer support is incredibly responsive. They solved my issue in less than 10 minutes."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-white dark:bg-gray-900 py-12 px-4 border-t border-gray-100 dark:border-gray-800">
+<div class="max-w-4xl mx-auto bg-primary rounded-2xl p-8 md:p-12 text-center text-white shadow-xl relative overflow-hidden">
+<div class="relative z-10 flex flex-col items-center gap-6">
+<h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Ready to get started?</h2>
+<p class="text-white/90 text-lg max-w-lg">Join thousands of users who are building their future today.</p>
+<button class="bg-white text-primary hover:bg-gray-50 text-base font-bold py-3 px-8 rounded-full shadow-lg transition-transform hover:scale-105">
+                        Get Started for Free
+                    </button>
+</div>
+<!-- Decorative Circle -->
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark py-10 px-4 border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<h2 class="text-gray-900 dark:text-white text-xl font-bold">BrandName</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm text-center md:text-left">© 2023 BrandName Inc. All rights reserved.</p>
+</div>
+<div class="flex gap-6">
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors text-sm font-medium" href="#">Privacy Policy</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors text-sm font-medium" href="#">Terms of Service</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary transition-colors text-sm font-medium" href="#">Support</a>
+</div>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<!-- Abstract Social Icon (Circle) -->
+<div class="w-6 h-6 rounded-full border border-current flex items-center justify-center text-[10px] font-bold">X</div>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">LinkedIn</span>
+<div class="w-6 h-6 rounded-md border border-current flex items-center justify-center text-[10px] font-bold">in</div>
+</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
